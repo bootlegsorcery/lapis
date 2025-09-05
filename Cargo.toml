@@ -1,0 +1,14 @@
+[package]
+name = "lapis"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1.40", features = ["full", "process"] }
+warp = "0.3"
+clap = { version = "4.2", features = ["derive"] }
+notify = "6.1"
+futures = "0.3"
+mime_guess = "2.0"
+tokio-stream = "0.1"
+anyhow = "1.0"
